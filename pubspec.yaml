@@ -1,0 +1,26 @@
+name: djvu
+description: A Flutter plugin for parsing and rendering DjVu files
+version: 0.0.1
+homepage: https://github.com/lkrjangid1/djvu
+
+environment:
+  sdk: ^3.5.3
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.lkrjangid.djvu
+        pluginClass: DjvuPlugin
+      ios:
+        pluginClass: DjvuPlugin
